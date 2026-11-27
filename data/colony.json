@@ -1,0 +1,49 @@
+{
+  "last_updated_at": "",
+  "marmots": [
+    {
+      "id": 0,
+      "name": "meatball",
+      "personality": "curious",
+      "activity": "exploring",
+      "location": "sleeping chamber",
+      "activity_started_at": "",
+      "activity_ends_at": ""
+    },
+    {
+      "id": 1,
+      "name": "ricecake",
+      "personality": "erratic",
+      "activity": "foraging",
+      "location": "meadow",
+      "activity_started_at": "",
+      "activity_ends_at": ""
+    },
+    {
+      "id": 2,
+      "name": "minion",
+      "personality": "weird",
+      "activity": "taking a nap",
+      "location": "sleeping chamber",
+      "activity_started_at": "",
+      "activity_ends_at": ""
+    },
+    {
+      "id": 3,
+      "name": "tenzin",
+      "personality": "slow",
+      "activity": "snacking",
+      "location": "entrance chamber",
+      "activity_started_at": "",
+      "activity_ends_at": ""
+    }
+  ],
+  "activity_history": [
+    {
+      "marmot_id": "0",
+      "activity": "exploring",
+      "location": "meadow",
+      "timestamp": ""
+    }
+  ]
+}

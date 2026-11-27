@@ -1,0 +1,51 @@
+{{define "styles" }}
+<link rel="stylesheet" href="/static/styles/home.css" />
+{{end}} {{define "content"}}
+<section class="card-section theme-hero">
+  <article class="card">
+    <div class="card-body">
+      <h3>WELCOME TO THE COLONY</h3>
+      <h2 class="card-title">What's happening in Marmotopia?</h2>
+      <p class="card-text">
+        Everyone's busy doing their own little marmot things.
+      </p>
+    </div>
+  </article>
+  <article class="card clickable">
+    <div class="card-body">
+      <h2 class="card-title">View colony</h2>
+      <a href="/colony" class="card-btn card-link-overlay"></a>
+    </div>
+  </article>
+</section>
+<section class="card-section theme-activity">
+  <article class="card">
+    <div class="card-body">
+      <h2 class="card-title">Recent Activity</h2>
+      <div>
+        <section class="card-section theme-profile">
+          {{ range .Marmots }}
+          <article class="card clickable">
+            <div class="card-body">
+              <h2 class="card-title">{{.Name}}</h2>
+              <a
+                href="/profile?name={{ .Name }}"
+                class="card-btn card-link-overlay"
+              ></a>
+              <p class="card-text">{{ .Activity }}</p>
+
+              <a href="#" class="card-btn">{{ .Location }}</a>
+            </div>
+          </article>
+          {{ end }}
+        </section>
+      </div>
+      <section class="card-section btn">
+        <div class="card-body btn">
+          <a href="/activity" class="card-btn theme-solo">See all</a>
+        </div>
+      </section>
+    </div>
+  </article>
+</section>
+{{end}}

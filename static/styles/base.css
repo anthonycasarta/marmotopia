@@ -1,0 +1,120 @@
+:root {
+    --bg-page: #DCE5EC;
+    /* Deeper cool mountain mist (gives white cards clear contrast) */
+    --surface-primary: #FFFFFF;
+    /* Clean snow white cards */
+    --surface-accent: #9FD1CC;
+    /* Richer glacier lake mint (noticeably teal, still light) */
+    --surface-warm: #F9DF9B;
+    /* Deeper sunlit buttercup (warm golden tint instead of pale cream) */
+    --ink-dark: #16202E;
+    /* Deeper slate granite text */
+    --ink-muted: #435369;
+    /* Higher-contrast weathered stone subtitle */
+    --accent-main: #DC6B19;
+    /* More vibrant marmot-belly amber-orange (buttons) */
+    --accent-teal: #1F6E69;
+    /* Deeper alpine lake teal (badges/links) */
+}
+
+/* Reset and base page look */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-page);
+    color: var(--ink-dark);
+    padding: 2rem;
+}
+
+.card-section {
+    --card-bg: transparent;
+    --card-text: var(--ink-dark);
+    --card-border: rgba(247, 241, 229, 0.15);
+    --card-shadow: none;
+    --btn-bg: var(--accent-main);
+    --btn-text: #ffffff;
+
+    max-width: 1100px;
+    margin: 0 auto 1rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr));
+    gap: 0.5rem;
+}
+
+/* Individual card */
+.card {
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card.clickable {
+    position: relative;
+    cursor: pointer;
+
+}
+
+.card.clickable:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+.card-link-overlay::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+}
+
+.card-body {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.card-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.card-title::first-letter {
+    text-transform: capitalize;
+}
+
+.card-text {
+    color: var(--card-text);
+    line-height: 1.5;
+}
+
+.card-text::first-letter {
+    text-transform: capitalize;
+}
+
+
+.card-btn {
+    display: inline-block;
+    align-self: flex-start;
+    margin-top: 0.5rem;
+    padding: 0.5rem 1rem;
+    color: var(--btn-bg);
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.card-btn::first-letter {
+    text-transform: capitalize;
+}
+
+.card-btn:hover {
+    color: var(--ink-muted);
+}
